@@ -7,9 +7,9 @@ const port=process.env.PORT||5000
 const app=express()
 
 app.get("/",(req,res)=>{
-    return res.json({message:"hello"})
+    return res.json({message:"hello from second"})
 })
 
-app.listen(port,()=>{
-    console.log("server started")
+app.listen(port, '0.0.0.0', () => {
+    console.log(`server started on port ${port}`)
 })
